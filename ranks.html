@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Valorant Fan Site - Ranks</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background-color: #1a2736;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      background-color: #1a2736;
+      text-align: center;
+      padding: 22px 20px;
+      border-bottom: 3px solid #fa4352;
+    }
+
+    header .logo {
+      font-size: 44px;
+      font-weight: bold;
+      color: #fa4352;
+      letter-spacing: 10px;
+    }
+
+    nav {
+      background-color: #1a2736;
+      display: flex;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 20px;
+      border-bottom: 2px solid #2a3644;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+      padding: 8px 18px;
+      border-radius: 4px;
+      letter-spacing: 1px;
+    }
+
+    nav a:hover { background-color: #fa4352; }
+    nav a.active { background-color: #fa4352; }
+
+    .page-banner img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .page-title {
+      text-align: center;
+      padding: 40px 20px 6px;
+      color: #fa4352;
+      font-size: 36px;
+      letter-spacing: 4px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #aaa;
+      margin-bottom: 36px;
+      font-size: 14px;
+    }
+
+    .ranks-container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 30px;
+    }
+
+    .rank-row {
+      display: flex;
+      align-items: center;
+      background-color: #1a2736;
+      border-left: 5px solid #ccc;
+      border-radius: 6px;
+      padding: 16px 20px;
+      margin-bottom: 12px;
+      gap: 16px;
+    }
+
+    .rank-row:hover { background-color: #22303f; }
+
+    .iron       { border-left-color: #8a8a8a; }
+    .bronze     { border-left-color: #cd7f32; }
+    .silver     { border-left-color: #c0c0c0; }
+    .gold       { border-left-color: #ffd700; }
+    .platinum   { border-left-color: #44c8d4; }
+    .diamond    { border-left-color: #b044ff; }
+    .ascendant  { border-left-color: #22ff88; }
+    .immortal   { border-left-color: #ff4444; }
+    .radiant    { border-left-color: #ffe566; }
+
+    .rank-icon-img {
+      width: 56px;
+      height: 56px;
+      object-fit: contain;
+      min-width: 56px;
+    }
+
+    .rank-info {
+      flex: 1;
+    }
+
+    .rank-info h2 {
+      font-size: 18px;
+      letter-spacing: 2px;
+      margin-bottom: 4px;
+    }
+
+    .rank-info p {
+      color: #bbb;
+      font-size: 13px;
+      line-height: 1.4;
+    }
+
+    .rank-tiers {
+      display: flex;
+      gap: 6px;
+    }
+
+    .tier-badge {
+      background-color: #1a2736;
+      border: 1px solid #444;
+      padding: 3px 9px;
+      border-radius: 4px;
+      font-size: 12px;
+      color: #ccc;
+    }
+
+    .note-box {
+      background-color: #1a2736;
+      border: 2px solid #fa4352;
+      border-radius: 6px;
+      padding: 20px;
+      margin-top: 26px;
+      margin-bottom: 50px;
+    }
+
+    .note-box h3 {
+      color: #fa4352;
+      margin-bottom: 10px;
+      font-size: 15px;
+      letter-spacing: 1px;
+    }
+
+    .note-box p {
+      color: #ccc;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    footer {
+      background-color: #1a2736;
+      text-align: center;
+      padding: 20px;
+      color: #aaa;
+      border-top: 2px solid #fa4352;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">VALORANT</div>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="agents.html">Agents</a>
+    <a href="maps.html">Maps</a>
+    <a href="ranks.html" class="active">Ranks</a>
+    <a href="champions.html">Champions</a>
+  </nav>
+
+  <div class="page-banner">
+  </div>
+
+  <h1 class="page-title">RANKS</h1>
+  <p class="subtitle">Climb the ladder. Prove your skill.</p>
+
+  <div class="ranks-container">
+
+    <div class="rank-row iron">
+      <img class="rank-icon-img" src="https://images-ext-1.discordapp.net/external/XLkxVfS_IeLF5XA4p0VC9Y5gTxr3GWwUgYe8SG82PVo/%3Fcb%3D20200623203101/https/static.wikia.nocookie.net/valorant/images/7/79/Iron_3_Rank.png/revision/latest?format=webp" alt="Iron" />
+      <div class="rank-info">
+        <h2>IRON</h2>
+        <p>The starting rank. Still learning the basics of the game.</p>
+      </div>
+      <div class="rank-tiers">
+        <span class="tier-badge">1</span>
+        <span class="tier-badge">2</span>
+        <span class="tier-badge">3</span>
+      </div>
+    </div>
+
+    <div class="rank-row bronze">
+      <img class="rank-icon-img" src="https://images-ext-1.discordapp.net/external/kw6GKFqpPUy9ni-QBORlqA8qNnLvqY0Dz593fQRDAfA/%3Fcb%3D20200623203313/https/static.wikia.nocookie.net/valorant/images/a/ae/Bronze_3_Rank.png/revision/latest?format=webp" alt="Bronze" />
+      <div class="rank-info">
+        <h2>BRONZE</h2>
+        <p>Understanding the game a little better and improving aim.</p>
+      </div>
+      <div class="rank-tiers">
+        <span class="tier-badge">1</span>
+        <span class="tier-badge">2</span>
+        <span class="tier-badge">3</span>
+      </div>
+    </div>
+
+    <div class="rank-row silver">
+      <img class="rank-icon-img" src="https://images-ext-1.discordapp.net/external/GeVCsHUT-Jmd_w4qO0fHhVPABtQMBTaUAbEil4US2NA/%3Fcb%3D20200623203413/https/static.wikia.nocookie.net/valorant/images/d/d7/Silver_3_Rank.png/revision/latest?format=webp" alt="Silver" />
+      <div class="rank-info">
+        <h2>SILVER</h2>
+        <p>Starting to understand positioning and basic team strategies.</p>
+      </div>
+      <div class="rank-tiers">
+        <span class="tier-badge">1</span>
+        <span class="tier-badge">2</span>
+        <span class="tier-badge">3</span>
+      </div>
+    </div>
+
+    <div class="rank-row gold">
+      <img class="rank-icon-img" src="https://images-ext-1.discordapp.net/external/UD2ncaJRMycwzu0JAd0fIo4ravrBZ17kgM25AzXCxQA/%3Fcb%3D20200623203417/https/static.wikia.nocookie.net/valorant/images/2/27/Gold_3_Rank.png/revision/latest?format=webp" alt="Gold" />
+      <div class="rank-info">
+        <h2>GOLD</h2>
+        <p>Good game sense and consistent aim. Above average for most players.</p>
+      </div>
+      <div class="rank-tiers">
+        <span class="tier-badge">1</span>
+        <span class="tier-badge">2</span>
+        <span class="tier-badge">3</span>
+      </div>
+    </div>
+
+    <div class="rank-row platinum">
+      <img class="rank-icon-img" src="https://images-ext-1.discordapp.net/external/ANQxeFvvsxpxxNt1R16tFfMcvyHDUOf-pXhRxO8CPhY/%3Fcb%3D20200623203607/https/static.wikia.nocookie.net/valorant/images/1/1b/Platinum_3_Rank.png/revision/latest?format=webp" alt="Platinum" />
+      <div class="rank-info">
+        <h2>PLATINUM</h2>
+        <p>Skilled players who use agent abilities effectively.</p>
+      </div>
+      <div class="rank-tiers">
+        <span class="tier-badge">1</span>
+        <span class="tier-badge">2</span>
+        <span class="tier-badge">3</span>
+      </div>
+    </div>
+
+    <div class="rank-row diamond">
+      <img class="rank-icon-img" src="https://images-ext-1.discordapp.net/external/Wqm66BECJse7H9kctJAgKWOGhrXCmNqNk5jqhrJb8wE/%3Fcb%3D20200623203611/https/static.wikia.nocookie.net/valorant/images/0/01/Diamond_3_Rank.png/revision/latest?format=webp" alt="Diamond" />
+      <div class="rank-info">
+        <h2>DIAMOND</h2>
+        <p>Top tier competitive players with great aim and game sense.</p>
+      </div>
+      <div class="rank-tiers">
+        <span class="tier-badge">1</span>
+        <span class="tier-badge">2</span>
+        <span class="tier-badge">3</span>
+      </div>
+    </div>
+
+    <div class="rank-row ascendant">
+      <img class="rank-icon-img" src="https://images-ext-1.discordapp.net/external/fP4VF1i65OPWBOhQEHllqWqrBYX3XHF0jdnZfhzbZXY/%3Fcb%3D20220616175519/https/static.wikia.nocookie.net/valorant/images/5/53/Ascendant_3_Rank.png/revision/latest?format=webp" alt="Ascendant" />
+      <div class="rank-info">
+        <h2>ASCENDANT</h2>
+        <p>Very skilled players who are close to the top level.</p>
+      </div>
+      <div class="rank-tiers">
+        <span class="tier-badge">1</span>
+        <span class="tier-badge">2</span>
+        <span class="tier-badge">3</span>
+      </div>
+    </div>
+
+    <div class="rank-row immortal">
+      <img class="rank-icon-img" src="https://images-ext-1.discordapp.net/external/SfLKQtIPPXg9bs71hA3TQyljRAUaSh-Y6i2WWYSH6hI/%3Fcb%3D20200623203617/https/static.wikia.nocookie.net/valorant/images/0/0b/Immortal_3_Rank.png/revision/latest?format=webp" alt="Immortal" />
+      <div class="rank-info">
+        <h2>IMMORTAL</h2>
+        <p>Elite players. Only a small percentage of all players reach this rank.</p>
+      </div>
+      <div class="rank-tiers">
+        <span class="tier-badge">1</span>
+        <span class="tier-badge">2</span>
+        <span class="tier-badge">3</span>
+      </div>
+    </div>
+
+    <div class="rank-row radiant">
+      <img class="rank-icon-img" src="https://images-ext-1.discordapp.net/external/0bePuCE6LfUTFPqmEv6QDPcYmd89_-JJzn4GZK_R-tk/%3Fcb%3D20200623203621/https/static.wikia.nocookie.net/valorant/images/1/1a/Radiant_Rank.png/revision/latest?format=webp" alt="Radiant" />
+      <div class="rank-info">
+        <h2>RADIANT</h2>
+        <p>The highest rank. Only the top 500 players per region can reach this. Near-professional level.</p>
+      </div>
+      <div class="rank-tiers">
+        <span class="tier-badge">TOP 500</span>
+      </div>
+    </div>
+
+    <div class="note-box">
+      <h3>📌 HOW RANKING WORKS</h3>
+      <p>
+        Play 5 unrated games first, then start your placement matches. You earn or lose Rank Rating (RR) based on wins and losses. You need 100 RR to rank up to the next tier. Each rank (except Radiant) has 3 tiers.
+      </p>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Valorant Fan Site. Made by Reizz.</p>
+  </footer>
+
+</body>
+</html>

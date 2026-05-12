@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Valorant Fan Site - Agents</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background-color: #1a2736;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      background-color: #1a2736;
+      text-align: center;
+      padding: 22px 20px;
+      border-bottom: 3px solid #fa4352;
+    }
+
+    header .logo {
+      font-size: 44px;
+      font-weight: bold;
+      color: #fa4352;
+      letter-spacing: 10px;
+    }
+
+    nav {
+      background-color: #1a2736;
+      display: flex;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 20px;
+      border-bottom: 2px solid #2a3644;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+      padding: 8px 18px;
+      border-radius: 4px;
+      letter-spacing: 1px;
+    }
+
+    nav a:hover { background-color: #fa4352; }
+    nav a.active { background-color: #fa4352; }
+
+    .page-banner img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .page-title {
+      text-align: center;
+      padding: 40px 20px 6px;
+      color: #fa4352;
+      font-size: 36px;
+      letter-spacing: 4px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #aaa;
+      margin-bottom: 36px;
+      font-size: 14px;
+    }
+
+    .role-section {
+      padding: 10px 40px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .role-section h2 {
+      color: #fa4352;
+      font-size: 20px;
+      letter-spacing: 3px;
+      margin-bottom: 14px;
+      border-bottom: 2px solid #fa4352;
+      padding-bottom: 6px;
+    }
+
+    .agents-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 36px;
+    }
+
+    .agent-card {
+      background-color: #1a2736;
+      border: 2px solid #2a3644;
+      border-radius: 8px;
+      overflow: hidden;
+      width: 175px;
+      text-align: center;
+    }
+
+    .agent-card:hover {
+      border-color: #fa4352;
+    }
+
+    .agent-card img {
+      width: 100%;
+      height: 130px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .agent-card .agent-info {
+      padding: 12px 10px;
+    }
+
+    .role-label {
+      display: inline-block;
+      font-size: 10px;
+      background-color: #fa4352;
+      color: white;
+      padding: 2px 7px;
+      border-radius: 3px;
+      margin-bottom: 6px;
+      letter-spacing: 1px;
+    }
+
+    .agent-card h3 {
+      font-size: 14px;
+      letter-spacing: 1px;
+      margin-bottom: 5px;
+    }
+
+    .agent-card p {
+      font-size: 11px;
+      color: #aaa;
+      line-height: 1.4;
+    }
+
+    footer {
+      background-color: #1a2736;
+      text-align: center;
+      padding: 20px;
+      color: #aaa;
+      border-top: 2px solid #fa4352;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">VALORANT</div>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="agents.html" class="active">Agents</a>
+    <a href="maps.html">Maps</a>
+    <a href="ranks.html">Ranks</a>
+    <a href="champions.html">Champions</a>
+  </nav>
+
+  <div class="page-banner">
+  </div>
+
+  <h1 class="page-title">AGENTS</h1>
+  <p class="subtitle">Choose your agent. Master your role.</p>
+
+  <div class="role-section">
+
+    <h2>⚔️ DUELISTS</h2>
+    <div class="agents-grid">
+
+      <div class="agent-card">
+        <img src="https://static.wikia.nocookie.net/valorant/images/1/14/Phoenix_icon.png/revision/latest?cb=20220316150508&path-prefix=id" alt="Phoenix" />
+        <div class="agent-info">
+          <span class="role-label">DUELIST</span>
+          <h3>PHOENIX</h3>
+          <p>Fire-based. Can heal himself with flames.</p>
+        </div>
+      </div>
+
+      <div class="agent-card">
+        <img src="https://titles.trackercdn.com/valorant-api/agents/add6443a-41bd-e414-f6ad-e58d267f4e95/displayicon.png" alt="Jett" />
+        <div class="agent-info">
+          <span class="role-label">DUELIST</span>
+          <h3>JETT</h3>
+          <p>Fast and agile. Dashes using wind.</p>
+        </div>
+      </div>
+
+      <div class="agent-card">
+        <img src="https://static.wikia.nocookie.net/valorant/images/b/b0/Reyna_icon.png/revision/latest/smart/width/250/height/250?cb=20230606161102" alt="Reyna" />
+        <div class="agent-info">
+          <span class="role-label">DUELIST</span>
+          <h3>REYNA</h3>
+          <p>Feeds on kills to heal or go invincible.</p>
+        </div>
+      </div>
+
+      <div class="agent-card">
+        <img src="https://static.wikia.nocookie.net/valorant/images/9/9c/Raze_icon.png/revision/latest/smart/width/250/height/250?cb=20230523180834" alt="Raze" />
+        <div class="agent-info">
+          <span class="role-label">DUELIST</span>
+          <h3>RAZE</h3>
+          <p>Explosive damage. Uses grenades and rockets.</p>
+        </div>
+      </div>
+
+      <div class="agent-card">
+        <img src="https://static.wikia.nocookie.net/valorant/images/1/17/Neon.png/revision/latest?cb=20230611032435&path-prefix=es" alt="Neon" />
+        <div class="agent-info">
+          <span class="role-label">DUELIST</span>
+          <h3>NEON</h3>
+          <p>Super fast with electric abilities.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <h2>🔍 INITIATORS</h2>
+    <div class="agents-grid">
+
+      <div class="agent-card">
+        <img src="https://static.wikia.nocookie.net/valorant/images/4/49/Sova_icon.png/revision/latest/smart/width/250/height/250?cb=20230523180933" alt="Sova" />
+        <div class="agent-info">
+          <span class="role-label">INITIATOR</span>
+          <h3>SOVA</h3>
+          <p>Finds enemies with a recon bow and drone.</p>
+        </div>
+      </div>
+
+      <div class="agent-card">
+        <img src="https://static.wikia.nocookie.net/valorant/images/3/33/Skye_icon.png/revision/latest/smart/width/250/height/250?cb=20230606161546" alt="Skye" />
+        <div class="agent-info">
+          <span class="role-label">INITIATOR</span>
+          <h3>SKYE</h3>
+          <p>Nature-based healer who scouts with animals.</p>
+        </div>
+      </div>
+
+      <div class="agent-card">
+        <img src="https://static.wikia.nocookie.net/valorant/images/5/53/Breach_icon.png/revision/latest/smart/width/250/height/250?cb=20230523180542" alt="Breach" />
+        <div class="agent-info">
+          <span class="role-label">INITIATOR</span>
+          <h3>BREACH</h3>
+          <p>Blasts through walls to stun enemies.</p>
+        </div>
+      </div>
+
+      <div class="agent-card">
+        <img src="https://static.wikia.nocookie.net/valorant/images/a/a6/Fade_icon.png/revision/latest/smart/width/250/height/250?cb=20230523161332" alt="Fade" />
+        <div class="agent-info">
+          <span class="role-label">INITIATOR</span>
+          <h3>FADE</h3>
+          <p>Uses fear and nightmares to track enemies.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <h2>🌫️ CONTROLLERS</h2>
+    <div class="agents-grid">
+
+      <div class="agent-card">
+        <img src="https://static.wikia.nocookie.net/valorant/images/4/4d/Brimstone_icon.png/revision/latest/smart/width/250/height/250?cb=20230523180558" alt="Brimstone" />
+        <div class="agent-info">
+          <span class="role-label">CONTROLLER</span>
+          <h3>BRIMSTONE</h3>
+          <p>Controls areas with smoke and fire from the sky.</p>
+        </div>
+      </div>
+
+      <div class="agent-card">
+        <img src="https://static.wikia.nocookie.net/valorant/images/5/5f/Viper_icon.png/revision/latest/smart/width/250/height/250?cb=20230523180950" alt="Viper" />
+        <div class="agent-info">
+          <span class="role-label">CONTROLLER</span>
+          <h3>VIPER</h3>
+          <p>Uses toxic gas and walls to block enemies.</p>
+        </div>
+      </div>
+
+      <div class="agent-card">
+        <img src="https://static.wikia.nocookie.net/valorant/images/b/b0/Omen_icon.png/revision/latest/smart/width/250/height/250?cb=20230523180801" alt="Omen" />
+        <div class="agent-info">
+          <span class="role-label">CONTROLLER</span>
+          <h3>OMEN</h3>
+          <p>Controls shadows. Can teleport and blind.</p>
+        </div>
+      </div>
+
+      <div class="agent-card">
+        <img src="https://static.wikia.nocookie.net/valorant/images/0/08/Astra_icon.png/revision/latest/smart/width/250/height/250?cb=20230523180525" alt="Astra" />
+        <div class="agent-info">
+          <span class="role-label">CONTROLLER</span>
+          <h3>ASTRA</h3>
+          <p>Places stars on the map for smokes and stuns.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <h2>🛡️ SENTINELS</h2>
+    <div class="agents-grid">
+
+      <div class="agent-card">
+        <img src="https://static.wikia.nocookie.net/valorant/images/1/15/Killjoy_icon.png/revision/latest/smart/width/250/height/250?cb=20230523180727" alt="Killjoy" />
+        <div class="agent-info">
+          <span class="role-label">SENTINEL</span>
+          <h3>KILLJOY</h3>
+          <p>Sets up turrets and gadgets to defend areas.</p>
+        </div>
+      </div>
+
+      <div class="agent-card">
+        <img src="https://static.wikia.nocookie.net/valorant/images/8/88/Cypher_icon.png/revision/latest/smart/width/250/height/250?cb=20230523180623" alt="Cypher" />
+        <div class="agent-info">
+          <span class="role-label">SENTINEL</span>
+          <h3>CYPHER</h3>
+          <p>Spy agent. Sets traps and cameras on the map.</p>
+        </div>
+      </div>
+
+      <div class="agent-card">
+        <img src="https://static.wikia.nocookie.net/valorant/images/7/74/Sage_icon.png/revision/latest?cb=20220316150523&path-prefix=id" alt="Sage" />
+        <div class="agent-info">
+          <span class="role-label">SENTINEL</span>
+          <h3>SAGE</h3>
+          <p>Healer. Can revive dead teammates.</p>
+        </div>
+      </div>
+
+      <div class="agent-card">
+        <img src="https://static.wikia.nocookie.net/valorant/images/0/09/Chamber_icon.png/revision/latest/smart/width/250/height/250?cb=20230523180616" alt="Chamber" />
+        <div class="agent-info">
+          <span class="role-label">SENTINEL</span>
+          <h3>CHAMBER</h3>
+          <p>Teleports and sets traps. Uses powerful guns.</p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <footer>
+    <p>&copy; 026 Valorant Fan Site. Made by Reizz.</p>
+  </footer>
+
+</body>
+</html>

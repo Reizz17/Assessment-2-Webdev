@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Valorant Fan Site - Maps</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background-color: #1a2736;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      background-color: #1a2736;
+      text-align: center;
+      padding: 22px 20px;
+      border-bottom: 3px solid #fa4352;
+    }
+
+    header .logo {
+      font-size: 44px;
+      font-weight: bold;
+      color: #fa4352;
+      letter-spacing: 10px;
+    }
+
+    nav {
+      background-color: #1a2736;
+      display: flex;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 20px;
+      border-bottom: 2px solid #2a3644;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+      padding: 8px 18px;
+      border-radius: 4px;
+      letter-spacing: 1px;
+    }
+
+    nav a:hover { background-color: #fa4352; }
+    nav a.active { background-color: #fa4352; }
+
+    .page-banner img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .page-title {
+      text-align: center;
+      padding: 40px 20px 6px;
+      color: #fa4352;
+      font-size: 36px;
+      letter-spacing: 4px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #aaa;
+      margin-bottom: 36px;
+      font-size: 14px;
+    }
+
+    .maps-container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 30px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .map-card {
+      background-color: #1a2736;
+      border: 2px solid #2a3644;
+      border-radius: 8px;
+      overflow: hidden;
+      width: 280px;
+    }
+
+    .map-card:hover {
+      border-color: #fa4352;
+    }
+
+    .map-card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .map-body {
+      padding: 16px;
+    }
+
+    .map-body h2 {
+      color: #fa4352;
+      font-size: 17px;
+      letter-spacing: 2px;
+      margin-bottom: 4px;
+    }
+
+    .map-body .location {
+      color: #aaa;
+      font-size: 12px;
+      letter-spacing: 1px;
+      margin-bottom: 8px;
+    }
+
+    .map-body p {
+      color: #ccc;
+      font-size: 12px;
+      line-height: 1.5;
+      margin-bottom: 10px;
+    }
+
+    .sites {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .site-badge {
+      background-color: #fa4352;
+      color: white;
+      padding: 3px 9px;
+      border-radius: 3px;
+      font-size: 11px;
+      font-weight: bold;
+    }
+
+    footer {
+      background-color: #1a2736;
+      text-align: center;
+      padding: 20px;
+      color: #aaa;
+      border-top: 2px solid #fa4352;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">VALORANT</div>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="agents.html">Agents</a>
+    <a href="maps.html" class="active">Maps</a>
+    <a href="ranks.html">Ranks</a>
+    <a href="champions.html">Champions</a>
+  </nav>
+
+  <div class="page-banner">
+  </div>
+
+  <h1 class="page-title">MAPS</h1>
+  <p class="subtitle">Know your battlefield. Win the fight.</p>
+
+  <div class="maps-container">
+
+    <div class="map-card">
+      <img src="https://static.wikia.nocookie.net/valorant/images/e/e7/Loading_Screen_Ascent.png/revision/latest?cb=20200607180020" alt="Ascent" />
+      <div class="map-body">
+        <h2>ASCENT</h2>
+        <div class="location">📍 Venice, Italy</div>
+        <p>Open Italian city map. Great for rifles and long-range fights. Very popular for beginners.</p>
+        <div class="sites">
+          <span class="site-badge">Site A</span>
+          <span class="site-badge">Site B</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="map-card">
+      <img src="https://static.wikia.nocookie.net/valorant/images/2/23/Loading_Screen_Bind.png/revision/latest/scale-to-width-down/1200?cb=20200620202316" alt="Bind" />
+      <div class="map-body">
+        <h2>BIND</h2>
+        <div class="location">📍 Morocco, Africa</div>
+        <p>Desert city with two one-way teleporters. No middle area. Great for sneaky plays.</p>
+        <div class="sites">
+          <span class="site-badge">Site A</span>
+          <span class="site-badge">Site B</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="map-card">
+      <img src="https://static.wikia.nocookie.net/valorant/images/d/d6/Loading_Screen_Split.png/revision/latest/scale-to-width-down/1200?cb=20230411161807" alt="Split" />
+      <div class="map-body">
+        <h2>SPLIT</h2>
+        <div class="location">📍 Tokyo, Japan</div>
+        <p>Japanese city with ropes to climb. Tight chokepoints, great for close-range fights.</p>
+        <div class="sites">
+          <span class="site-badge">Site A</span>
+          <span class="site-badge">Site B</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="map-card">
+      <img src="https://static.wikia.nocookie.net/valorant/images/7/70/Loading_Screen_Haven.png/revision/latest?cb=20200620202335" alt="Haven" />
+      <div class="map-body">
+        <h2>HAVEN</h2>
+        <div class="location">📍 Thimphu, Bhutan</div>
+        <p>The only map with THREE spike sites. Set in a monastery. Gives attackers more options.</p>
+        <div class="sites">
+          <span class="site-badge">Site A</span>
+          <span class="site-badge">Site B</span>
+          <span class="site-badge">Site C</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="map-card">
+      <img src="https://static.wikia.nocookie.net/valorant/images/1/13/Loading_Screen_Icebox.png/revision/latest?cb=20250730171440" alt="Icebox" />
+      <div class="map-body">
+        <h2>ICEBOX</h2>
+        <div class="location">📍 Arctic, Russia</div>
+        <p>Frozen facility with ziplines and lots of vertical space. One of the harder maps to learn.</p>
+        <div class="sites">
+          <span class="site-badge">Site A</span>
+          <span class="site-badge">Site B</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="map-card">
+      <img src="https://images-ext-1.discordapp.net/external/7TG4yJ9E8zN6MyOTu5k0K3NznUMm1w5M_3jxLTAYNUk/%3Fcb%3D20260106175937/https/static.wikia.nocookie.net/valorant/images/1/10/Loading_Screen_Breeze.png/revision/latest/scale-to-width-down/1000?format=webp" alt="Breeze" />
+      <div class="map-body">
+        <h2>BREEZE</h2>
+        <div class="location">📍 Caribbean Island</div>
+        <p>Wide open tropical island with very long sight lines. Best for snipers.</p>
+        <div class="sites">
+          <span class="site-badge">Site A</span>
+          <span class="site-badge">Site B</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="map-card">
+      <img src="https://images-ext-1.discordapp.net/external/Lm8VG7NAfOK9RoHRTbiLvRwTO57XTGxrXo8chSGBpJI/%3Fcb%3D20210908143656/https/static.wikia.nocookie.net/valorant/images/f/fc/Loading_Screen_Fracture.png/revision/latest/scale-to-width-down/1000?format=webp" alt="Fracture" />
+      <div class="map-body">
+        <h2>FRACTURE</h2>
+        <div class="location">📍 New Mexico, USA</div>
+        <p>H-shaped map where attackers can come from two sides at once. Defenders must rotate fast.</p>
+        <div class="sites">
+          <span class="site-badge">Site A</span>
+          <span class="site-badge">Site B</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="map-card">
+      <img src="https://images-ext-1.discordapp.net/external/fAIwbrAwV8DrZMw6G_boUFEY-z4pENj-tp0cW6wocTI/%3Fcb%3D20220622132842/https/static.wikia.nocookie.net/valorant/images/a/af/Loading_Screen_Pearl.png/revision/latest/scale-to-width-down/1000?format=webp" alt="Pearl" />
+      <div class="map-body">
+        <h2>PEARL</h2>
+        <div class="location">📍 Lisbon, Portugal (Underwater)</div>
+        <p>Underwater city with a classic 3-lane layout. Balanced and clean. Good for all players.</p>
+        <div class="sites">
+          <span class="site-badge">Site A</span>
+          <span class="site-badge">Site B</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Valorant Fan Site. Made by Reizz.</p>
+  </footer>
+
+</body>
+</html>

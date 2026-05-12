@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Valorant Fan Site - Home</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #0d1316;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      background-color: #0d1316;
+      text-align: center;
+      padding: 22px 20px;
+      border-bottom: 3px solid #da0b1c;
+    }
+
+    header .logo {
+      font-size: 44px;
+      font-weight: bold;
+      color: #da0b1c;
+      letter-spacing: 10px;
+    }
+
+    nav {
+      background-color: #0d1316;
+      display: flex;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 20px;
+      border-bottom: 2px solid #0d1316;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+      padding: 8px 18px;
+      border-radius: 4px;
+      letter-spacing: 1px;
+    }
+
+    nav a:hover {
+      background-color: #da0b1c;
+    }
+
+    nav a.active {
+      background-color: #da0b1c;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 50px 20px 40px;
+      background-color: #0d1316;
+      border-bottom: 2px solid #da0b1c;
+    }
+
+    .hero img {
+      width: 100%;
+      max-width: 860px;
+      height: 380px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 2px solid #da0b1c;
+      margin-bottom: 28px;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .hero h2 {
+      font-size: 26px;
+      color: white;
+      letter-spacing: 3px;
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      color: #aaa;
+      font-size: 15px;
+      margin-bottom: 26px;
+    }
+
+    .hero a {
+      background-color: #da0b1c;
+      color: white;
+      padding: 13px 30px;
+      text-decoration: none;
+      font-size: 15px;
+      border-radius: 4px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .hero a:hover {
+      background-color: #da0b1c;
+    }
+
+    .quick-info {
+      padding: 50px 30px;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .quick-info h2 {
+      font-size: 24px;
+      color: #da0b1c;
+      letter-spacing: 3px;
+      margin-bottom: 24px;
+      text-align: center;
+    }
+
+    .info-boxes {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      justify-content: center;
+    }
+
+    .info-box {
+      background-color: #0d1316;
+      border-left: 4px solid #da0b1c;
+      border-radius: 6px;
+      padding: 20px;
+      flex: 1;
+      min-width: 200px;
+    }
+
+    .info-box h3 {
+      color: #da0b1c;
+      font-size: 13px;
+      letter-spacing: 2px;
+      margin-bottom: 8px;
+    }
+
+    .info-box p {
+      color: #ccc;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .featured {
+      background-color: #0d1316;
+      padding: 50px 30px;
+      border-top: 2px solid #0d1316;
+    }
+
+    .featured h2 {
+      text-align: center;
+      font-size: 24px;
+      color: #da0b1c;
+      letter-spacing: 3px;
+      margin-bottom: 30px;
+    }
+
+    .featured-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      max-width: 960px;
+      margin: 0 auto;
+      justify-content: center;
+    }
+
+    .featured-card {
+      background-color: #0d1316;
+      border: 2px solid #0d1316;
+      border-radius: 8px;
+      overflow: hidden;
+      width: 280px;
+    }
+
+    .featured-card:hover {
+      border-color: #da0b1c;
+    }
+
+    .featured-card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+
+    .featured-card .card-body {
+      padding: 16px;
+    }
+
+    .featured-card h3 {
+      color: #da0b1c;
+      font-size: 15px;
+      letter-spacing: 2px;
+      margin-bottom: 8px;
+    }
+
+    .featured-card p {
+      color: #bbb;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    footer {
+      background-color: #0d1316;
+      text-align: center;
+      padding: 20px;
+      color: #aaa;
+      border-top: 2px solid #da0b1c;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">VALORANT</div>
+  </header>
+
+  <nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="about.html">About</a>
+    <a href="agents.html">Agents</a>
+    <a href="maps.html">Maps</a>
+    <a href="ranks.html">Ranks</a>
+    <a href="champions.html">Champions</a>
+  </nav>
+
+  <div class="hero">
+    <img src="https://www.pngall.com/wp-content/uploads/13/Valorant-Logo-PNG-Cutout.png" alt="Valorant Hero Image" />
+    <h2>WELCOME TO THE WORLD OF VALORANT</h2>
+    <p>A 5v5 character-based tactical shooter. Precision. Strategy. Teamwork.</p>
+    <a href="about.html">Learn More</a>
+  </div>
+
+  <div class="quick-info">
+    <h2>WHAT IS VALORANT?</h2>
+    <div class="info-boxes">
+      <div class="info-box">
+        <h3>🎮 THE GAME</h3>
+        <p>Valorant is a free-to-play 5v5 tactical shooter made by Riot Games. One team attacks, one defends.</p>
+      </div>
+      <div class="info-box">
+        <h3>🕵️ AGENTS</h3>
+        <p>Pick from a roster of unique agents, each with special abilities that can change the outcome of a round.</p>
+      </div>
+      <div class="info-box">
+        <h3>🗺️ MAPS</h3>
+        <p>Fight across detailed maps set in real-world locations like Japan, Italy, Morocco, and more.</p>
+      </div>
+      <div class="info-box">
+        <h3>🏆 RANKED</h3>
+        <p>Climb from Iron all the way to Radiant. Prove you are among the best players in your region.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="featured">
+    <h2>FEATURED</h2>
+    <div class="featured-grid">
+
+      <div class="featured-card">
+        <div class="card-body">
+          <h3>AGENTS</h3>
+          <p>Meet the agents of Valorant. Each one has unique abilities and a different role in the team.</p>
+        </div>
+      </div>
+
+      <div class="featured-card">
+        <div class="card-body">
+          <h3>MAPS</h3>
+          <p>Explore the battlegrounds. From icy tundras to sun-soaked islands, every map tells a story.</p>
+        </div>
+      </div>
+
+      <div class="featured-card">
+        <div class="card-body">
+          <h3>RANKS</h3>
+          <p>From Iron to Radiant — learn the ranking system and what it takes to reach the top.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Valorant Fan Site. Made by Reizz.</p>
+  </footer>
+
+</body>
+</html>
